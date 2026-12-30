@@ -11,5 +11,5 @@ Our application will:
 
 
 To Run the App:
-Add any test pdf in documents folder 
-Run main.py "python main.py"
+Add any test pdf in documents folder. 
+Run main.py "python main.py".
