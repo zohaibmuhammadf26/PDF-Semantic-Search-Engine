@@ -10,6 +10,6 @@ Our application will:
 8. Display matching content and similarity scores.
 
 
-To Run the App:
-Add any test pdf in documents folder. 
-Run main.py "python main.py".
+#To Run the App:
+1. Add any test pdf in documents folder. 
+2. Run main.py "python main.py".
