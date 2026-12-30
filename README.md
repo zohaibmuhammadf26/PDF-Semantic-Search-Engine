@@ -8,3 +8,8 @@ Our application will:
 6. Accept questions from users.
 7. Retrieve the most relevant chunks.
 8. Display matching content and similarity scores.
+
+
+To Run the App:
+Add any test pdf in documents folder 
+Run main.py "python main.py"
